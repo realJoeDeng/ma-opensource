@@ -1,4 +1,4 @@
-# 并购案例库 · 公开版
+# 并购案例库 · 订阅版
 
 [打开并购案例库](https://openmacases.github.io/)
 
